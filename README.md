@@ -1,6 +1,6 @@
-##Welcome To Another Project!
+# Welcome To Another Project!
 
-What I have on mind for this project is this:
+What I have on mind for this project is these:
 <ul>
     <li>Illustrate character cards and backs</li>
     <li>Using states to decide if the cards are flipped or not</li>
